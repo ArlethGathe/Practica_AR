@@ -45,8 +45,6 @@
     "com.unity.modules.vehicles": "1.0.0",
     "com.unity.modules.video": "1.0.0",
     "com.unity.modules.wind": "1.0.0",
-    "com.unity.modules.xr": "1.0.0",
-    "com.unity.xr.arfoundation": "6.4.3",
-    "com.unity.xr.arcore": "6.4.3"
+    "com.unity.modules.xr": "1.0.0"
   }
 }

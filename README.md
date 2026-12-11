@@ -1,20 +1,15 @@
-﻿# Práctica AR · CasaGathe
+# CasaGathe · Práctica de realidad aumentada
 
-Maqueta del departamento para Android con cámara en vivo, detección de superficies horizontales y anclaje espacial. El proyecto utiliza Unity 6000.6.5f1, AR Foundation y ARCore.
+Demostración para computadora con **Unity 6000.6.5f1**, una webcam y un marcador impreso. La maqueta del departamento aparece sobre la imagen en vivo y sigue la posición y la orientación del marcador.
 
-## Uso en el celular
+## Demostración con webcam
 
-1. Abre la app en un Android compatible con ARCore y permite el acceso a la cámara.
-2. Apunta a una mesa o al piso y mueve el celular lentamente para detectar la superficie.
-3. Toca la superficie para colocar la maqueta. Rodea la maqueta para verla desde distintos ángulos.
-4. Usa **Ver interior** para ocultar la azotea y **Volver a colocar** para empezar de nuevo.
+1. Descarga [Marcador_AR.svg](Marcador_AR.svg). Ábrelo en el navegador e imprímelo en papel blanco. Conserva el margen blanco. También puedes mostrarlo en otra pantalla.
+2. Abre el proyecto con Unity Hub. Abre la escena Departamento desde el panel Project y pulsa **Play**.
+3. En la pestaña Game, pulsa **Activar webcam**. Si Windows lo solicita, permite que Unity use la cámara.
+4. Muestra el marcador completo a la webcam en un lugar iluminado. Inclina el marcador o mueve la cámara para ver cambiar la perspectiva.
+5. Usa **Ver interior** para ocultar la azotea y **Ver azotea** para recuperarla. **Vista previa** apaga la webcam y permite girar la maqueta arrastrando con el ratón.
 
-## Abrir y compilar
+La vista previa sirve para inspeccionar el modelo cuando la computadora no tiene cámara.
 
-1. Agrega esta carpeta en Unity Hub y abre el proyecto con Unity 6000.6.5f1.
-2. Abre la escena `Assets/Scenes/Departamento.unity`. En **Play**, el Editor muestra una vista previa que se puede girar con el ratón.
-3. Instala **Android Build Support**, el **SDK/NDK** y **OpenJDK** para esa versión desde Unity Hub.
-4. Selecciona Android en **File → Build Profiles**. Ejecuta **CasaGathe AR → Configurar Android** para aplicar ARCore y preparar el renderizado de la cámara.
-5. Usa **Build And Run** con un celular Android ARM64 compatible. Unity debe poder descargar los paquetes al importar el proyecto.
-
-La cámara, la detección de superficies y el anclaje requieren un dispositivo compatible.
+El recorrido de primera persona se entrega en [Practica_VR](https://github.com/ArlethGathe/Practica_VR).
